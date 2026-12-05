@@ -1,0 +1,45 @@
+title: "App idea: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! A few lines are enough. You can write in English or Spanish.
+        ¡Gracias! Bastan unas líneas. Puedes escribir en español o en inglés.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should the app solve? / ¿Qué problema resolvería?
+      placeholder: "I never know which app is using the camera."
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you handle it today? / ¿Cómo lo resuelves hoy?
+      placeholder: "Another app, a script, nothing…"
+    validations:
+      required: false
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would the app do? / ¿Qué haría la app?
+      description: Keep it small and focused. / Mejor pequeña y concreta.
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac and macOS / Tu Mac y macOS
+      placeholder: "MacBook Pro M3, macOS 26"
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before posting / Antes de publicar
+      options:
+        - label: I searched and this idea isn't here yet. / He buscado y esta idea no está ya.
+          required: true
+        - label: I didn't include personal data. / No he puesto datos personales.
+          required: true
